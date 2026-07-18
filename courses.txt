@@ -1,0 +1,6 @@
+COS201|Introduction to Programming II|3|A|2023/2024 First Semester
+MTH201|Mathematical Methods I|3|B|2023/2024 First Semester
+GST201|Nigerian Peoples and Culture|2|A|2023/2024 First Semester
+COS202|Object-Oriented Programming|3|A|2023/2024 Second Semester
+PHY202|Electricity and Magnetism|3|C|2023/2024 Second Semester
+STA202|Statistics for Physical Sciences|2|B|2023/2024 Second Semester

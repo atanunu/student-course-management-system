@@ -1,0 +1,20 @@
+# Compiled build output
+out/
+*.class
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# User-generated exports (created at runtime, not part of the project)
+transcript.html
+courses.csv
